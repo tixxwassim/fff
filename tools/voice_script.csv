@@ -1,0 +1,181 @@
+﻿language,line_key,speaker,text,save_file_as
+en,g_four,guest,Stay with us. Stay for a very long time.,assets/voices/en/g_four.ogg
+fr,g_four,guest,Restez avec nous. Restez très longtemps.,assets/voices/fr/g_four.ogg
+ar,g_four,guest,ابقي معنا. ابقي مدة طويلة جدًا.,assets/voices/ar/g_four.ogg
+en,g_leg,guest,Another guest. Another guest.,assets/voices/en/g_leg.ogg
+fr,g_leg,guest,Une autre cliente. Une autre cliente.,assets/voices/fr/g_leg.ogg
+ar,g_leg,guest,نزيلة أخرى. نزيلة أخرى.,assets/voices/ar/g_leg.ogg
+en,g_red,guest,"Welcome, sister... so warm... so bright in here.",assets/voices/en/g_red.ogg
+fr,g_red,guest,"Bienvenue, ma sœur... si chaud... si lumineux ici.",assets/voices/fr/g_red.ogg
+ar,g_red,guest,أهلًا يا أختي... دافئ جدًا... ومضيء هنا.,assets/voices/ar/g_red.ogg
+en,s_adam_1,adam,Mama?,assets/voices/en/s_adam_1.ogg
+fr,s_adam_1,adam,Maman ?,assets/voices/fr/s_adam_1.ogg
+ar,s_adam_1,adam,ماما؟,assets/voices/ar/s_adam_1.ogg
+en,s_adam_2,mother,"Adam! My baby! Oh, thank God. Thank God!",assets/voices/en/s_adam_2.ogg
+fr,s_adam_2,mother,"Adam ! Mon bébé ! Oh, merci mon Dieu !",assets/voices/fr/s_adam_2.ogg
+ar,s_adam_2,mother,آدم! حبيبي! الحمد لله، الحمد لله!,assets/voices/ar/s_adam_2.ogg
+en,s_adam_3,adam,The man said you would not come. He said the dark things would hurt you.,assets/voices/en/s_adam_3.ogg
+fr,s_adam_3,adam,Le monsieur a dit que tu ne viendrais pas. Il a dit que les choses sombres te feraient du mal.,assets/voices/fr/s_adam_3.ogg
+ar,s_adam_3,adam,قال الرجل إنكِ لن تأتي. قال إن الأشياء المظلمة ستؤذيكِ.,assets/voices/ar/s_adam_3.ogg
+en,s_adam_4,mother,I'm here. I will never leave you again.,assets/voices/en/s_adam_4.ogg
+fr,s_adam_4,mother,Je suis là. Je ne te quitterai plus jamais.,assets/voices/fr/s_adam_4.ogg
+ar,s_adam_4,mother,أنا هنا. لن أتركك أبدًا بعد الآن.,assets/voices/ar/s_adam_4.ogg
+en,s_baker_1,mother,"Excuse me. I am looking for my son. He is six, brown jacket, missing for four days. Have you seen him?",assets/voices/en/s_baker_1.ogg
+fr,s_baker_1,mother,"Excusez-moi. Je cherche mon fils. Il a six ans, une veste marron, il a disparu depuis quatre jours. Vous l'avez vu ?",assets/voices/fr/s_baker_1.ogg
+ar,s_baker_1,mother,المعذرة. أبحث عن ابني. عمره ست سنوات، يرتدي سترة بنية، ومفقود منذ أربعة أيام. هل رأيته؟,assets/voices/ar/s_baker_1.ogg
+en,s_baker_2,baker,"Oh, you poor thing. A little boy came by two days ago, walking east toward Willow Lane. I called after him, but he did not turn around.",assets/voices/en/s_baker_2.ogg
+fr,s_baker_2,baker,"Oh, ma pauvre. Un petit garçon est passé il y a deux jours, vers l'est, en direction du chemin des Saules. Je l'ai appelé, mais il ne s'est pas retourné.",assets/voices/fr/s_baker_2.ogg
+ar,s_baker_2,baker,يا مسكينة. مرّ ولد صغير قبل يومين متجهًا شرقًا نحو ممر الصفصاف. ناديته لكنه لم يلتفت.,assets/voices/ar/s_baker_2.ogg
+en,s_baker_3,baker,Be careful. Nobody goes down that lane anymore. And talk to old Mrs. Hanna on the plaza bench. She sees everything.,assets/voices/en/s_baker_3.ogg
+fr,s_baker_3,baker,"Faites attention. Plus personne n'emprunte ce chemin. Et parlez à la vieille Mme Hanna, sur le banc de la place. Elle voit tout.",assets/voices/fr/s_baker_3.ogg
+ar,s_baker_3,baker,انتبهي. لا أحد يسير في ذلك الممر بعد الآن. وتحدثي إلى السيدة حنّا العجوز على مقعد الساحة. إنها ترى كل شيء.,assets/voices/ar/s_baker_3.ogg
+en,s_baker_again,baker,"Willow Lane is east of the main street. Take care, dear.",assets/voices/en/s_baker_again.ogg
+fr,s_baker_again,baker,Le chemin des Saules est à l'est de la rue principale. Prenez soin de vous.,assets/voices/fr/s_baker_again.ogg
+ar,s_baker_again,baker,ممر الصفصاف شرق الشارع الرئيسي. اعتني بنفسك يا عزيزتي.,assets/voices/ar/s_baker_again.ogg
+en,s_car,mother,"The car! Quick, get in!",assets/voices/en/s_car.ogg
+fr,s_car,mother,"La voiture ! Vite, monte !",assets/voices/fr/s_car.ogg
+ar,s_car,mother,السيارة! بسرعة، اركب!,assets/voices/ar/s_car.ogg
+en,s_caught,mother,No! Stay away from me!,assets/voices/en/s_caught.ogg
+fr,s_caught,mother,Non ! Ne m'approchez pas !,assets/voices/fr/s_caught.ogg
+ar,s_caught,mother,لا! ابتعدوا عني!,assets/voices/ar/s_caught.ogg
+en,s_dark_1,mother,AH! What is that at the window?!,assets/voices/en/s_dark_1.ogg
+fr,s_dark_1,mother,"AH ! Qu'est-ce que c'est, à la fenêtre ?!",assets/voices/fr/s_dark_1.ogg
+ar,s_dark_1,mother,آه! ما هذا عند النافذة؟!,assets/voices/ar/s_dark_1.ogg
+en,s_dark_2,mother,It's gone... Was I dreaming?,assets/voices/en/s_dark_2.ogg
+fr,s_dark_2,mother,C'est parti... Je rêvais ?,assets/voices/fr/s_dark_2.ogg
+ar,s_dark_2,mother,اختفى... هل كنت أحلم؟,assets/voices/ar/s_dark_2.ogg
+en,s_dark_3,mother,No... it's back. It's staring at me.,assets/voices/en/s_dark_3.ogg
+fr,s_dark_3,mother,Non... il est de retour. Il me regarde.,assets/voices/fr/s_dark_3.ogg
+ar,s_dark_3,mother,لا... لقد عاد. إنه يحدق بي.,assets/voices/ar/s_dark_3.ogg
+en,s_dark_4,mother,It vanishes in the light. It cannot bear the light.,assets/voices/en/s_dark_4.ogg
+fr,s_dark_4,mother,Il disparaît dans la lumière. Il ne supporte pas la lumière.,assets/voices/fr/s_dark_4.ogg
+ar,s_dark_4,mother,يختفي في الضوء. لا يحتمل الضوء.,assets/voices/ar/s_dark_4.ogg
+en,s_desk_1,mother,A key marked STAFF. And the guests are all looking at me...,assets/voices/en/s_desk_1.ogg
+fr,s_desk_1,mother,Une clé marquée PERSONNEL. Et tous les clients me regardent...,assets/voices/fr/s_desk_1.ogg
+ar,s_desk_1,mother,مفتاح مكتوب عليه موظفون. والنزلاء جميعًا ينظرون إليّ...,assets/voices/ar/s_desk_1.ogg
+en,s_end_1,adam,Mama... is it morning?,assets/voices/en/s_end_1.ogg
+fr,s_end_1,adam,Maman... c'est le matin ?,assets/voices/fr/s_end_1.ogg
+ar,s_end_1,adam,ماما... هل هذا هو الصباح؟,assets/voices/ar/s_end_1.ogg
+en,s_end_2,mother,"Yes, my love. We are going home.",assets/voices/en/s_end_2.ogg
+fr,s_end_2,mother,"Oui, mon amour. Nous rentrons à la maison.",assets/voices/fr/s_end_2.ogg
+ar,s_end_2,mother,نعم يا حبيبي. نحن عائدان إلى البيت.,assets/voices/ar/s_end_2.ogg
+en,s_esc_1,mother,"Stay close to me, Adam. Hold my hand.",assets/voices/en/s_esc_1.ogg
+fr,s_esc_1,mother,"Reste près de moi, Adam. Tiens ma main.",assets/voices/fr/s_esc_1.ogg
+ar,s_esc_1,mother,ابقَ قريبًا مني يا آدم. أمسك بيدي.,assets/voices/ar/s_esc_1.ogg
+en,s_esc_2,adam,"Mama, they are scared of your flashlight!",assets/voices/en/s_esc_2.ogg
+fr,s_esc_2,adam,"Maman, ils ont peur de ta lampe !",assets/voices/fr/s_esc_2.ogg
+ar,s_esc_2,adam,ماما، إنهم يخافون من مصباحك!,assets/voices/ar/s_esc_2.ogg
+en,s_gen_1,mother,The staff door opens. It's pitch dark in there. And I can hear breathing.,assets/voices/en/s_gen_1.ogg
+fr,s_gen_1,mother,La porte du personnel s'ouvre. Il fait noir là-dedans. Et j'entends respirer.,assets/voices/fr/s_gen_1.ogg
+ar,s_gen_1,mother,باب الموظفين ينفتح. الظلام دامس هناك. وأسمع أنفاسًا.,assets/voices/ar/s_gen_1.ogg
+en,s_gen_2,mother,My flashlight. They hate the light. Keep it on them.,assets/voices/en/s_gen_2.ogg
+fr,s_gen_2,mother,Ma lampe. Ils détestent la lumière. Gardons-la braquée sur eux.,assets/voices/fr/s_gen_2.ogg
+ar,s_gen_2,mother,مصباحي. إنهم يكرهون الضوء. سأبقيه موجّهًا نحوهم.,assets/voices/ar/s_gen_2.ogg
+en,s_gen_on,adam,"Light! Look, Mama, they are running away!",assets/voices/en/s_gen_on.ogg
+fr,s_gen_on,adam,"De la lumière ! Regarde, maman, ils s'enfuient !",assets/voices/fr/s_gen_on.ogg
+ar,s_gen_on,adam,ضوء! انظري يا ماما، إنهم يهربون!,assets/voices/ar/s_gen_on.ogg
+en,s_intro_1,mother,Four days. Four days since Adam disappeared.,assets/voices/en/s_intro_1.ogg
+fr,s_intro_1,mother,Quatre jours. Quatre jours depuis la disparition d'Adam.,assets/voices/fr/s_intro_1.ogg
+ar,s_intro_1,mother,أربعة أيام. أربعة أيام منذ اختفى آدم.,assets/voices/ar/s_intro_1.ogg
+en,s_intro_2,mother,He is only six. He must be so frightened... The police found nothing. So I will search every street myself.,assets/voices/en/s_intro_2.ogg
+fr,s_intro_2,mother,Il n'a que six ans. Il doit avoir si peur... La police n'a rien trouvé. Alors je fouillerai chaque rue moi-même.,assets/voices/fr/s_intro_2.ogg
+ar,s_intro_2,mother,عمره ست سنوات فقط. لا بد أنه خائف جدًا... الشرطة لم تجد شيئًا. لذلك سأبحث في كل شارع بنفسي.,assets/voices/ar/s_intro_2.ogg
+en,s_intro_3,mother,The park first. He loved the swings.,assets/voices/en/s_intro_3.ogg
+fr,s_intro_3,mother,Le parc d'abord. Il adorait les balançoires.,assets/voices/fr/s_intro_3.ogg
+ar,s_intro_3,mother,الحديقة أولًا. كان يحب الأرجوحة.,assets/voices/ar/s_intro_3.ogg
+en,s_lobby_1,mother,Everyone here looks... strange.,assets/voices/en/s_lobby_1.ogg
+fr,s_lobby_1,mother,Tout le monde ici a l'air... étrange.,assets/voices/fr/s_lobby_1.ogg
+ar,s_lobby_1,mother,الجميع هنا يبدون... غريبين.,assets/voices/ar/s_lobby_1.ogg
+en,s_lobby_2,mother,That man's eyes are red. That woman has only one leg. And that one... has four.,assets/voices/en/s_lobby_2.ogg
+fr,s_lobby_2,mother,Cet homme a les yeux rouges. Cette femme n'a qu'une jambe. Et celui-là... en a quatre.,assets/voices/fr/s_lobby_2.ogg
+ar,s_lobby_2,mother,عينا ذلك الرجل حمراوان. وتلك المرأة لها ساق واحدة. وذلك... له أربع.,assets/voices/ar/s_lobby_2.ogg
+en,s_lobby_3,mother,I don't care. I only want my son.,assets/voices/en/s_lobby_3.ogg
+fr,s_lobby_3,mother,Peu importe. Je veux seulement mon fils.,assets/voices/fr/s_lobby_3.ogg
+ar,s_lobby_3,mother,لا يهمني. أريد ابني فقط.,assets/voices/ar/s_lobby_3.ogg
+en,s_nursery_1,mother,"A nursery hidden in the wall... four little beds. Leo, Sara, Omar... Adam.",assets/voices/en/s_nursery_1.ogg
+fr,s_nursery_1,mother,"Une nurserie cachée dans le mur... quatre petits lits. Leo, Sara, Omar... Adam.",assets/voices/fr/s_nursery_1.ogg
+ar,s_nursery_1,mother,حضانة مخبأة في الجدار... أربعة أسرّة صغيرة. ليو، سارة، عمر... آدم.,assets/voices/ar/s_nursery_1.ogg
+en,s_nursery_2,mother,His blanket is still warm. He was here tonight. Which means... he is still in this hotel.,assets/voices/en/s_nursery_2.ogg
+fr,s_nursery_2,mother,Sa couverture est encore tiède. Il était ici ce soir. Ce qui veut dire... qu'il est encore dans cet hôtel.,assets/voices/fr/s_nursery_2.ogg
+ar,s_nursery_2,mother,غطاؤه ما زال دافئًا. كان هنا الليلة. وهذا يعني... أنه ما زال في هذا الفندق.,assets/voices/ar/s_nursery_2.ogg
+en,s_old_1,old,"You are the boy's mother. I saw him, child. A man in a grey coat held his hand.",assets/voices/en/s_old_1.ogg
+fr,s_old_1,old,"Vous êtes la mère du garçon. Je l'ai vu, ma fille. Un homme en manteau gris lui tenait la main.",assets/voices/fr/s_old_1.ogg
+ar,s_old_1,old,أنتِ أم الولد. لقد رأيته يا ابنتي. كان رجل يرتدي معطفًا رماديًا يمسك بيده.,assets/voices/ar/s_old_1.ogg
+en,s_old_2,old,"The mist comes at night, from the east. Stay in the light, whatever you do. And when a sign tells you not to approach... believe it.",assets/voices/en/s_old_2.ogg
+fr,s_old_2,old,"La brume vient la nuit, de l'est. Restez dans la lumière, quoi qu'il arrive. Et quand un panneau vous dit de ne pas approcher... croyez-le.",assets/voices/fr/s_old_2.ogg
+ar,s_old_2,old,الضباب يأتي ليلًا من الشرق. ابقي في الضوء مهما حدث. وعندما تقول لك لافتة لا تقترب... صدّقيها.,assets/voices/ar/s_old_2.ogg
+en,s_old_again,old,"Stay in the light, dear. Stay in the light.",assets/voices/en/s_old_again.ogg
+fr,s_old_again,old,"Restez dans la lumière, ma fille. Restez dans la lumière.",assets/voices/fr/s_old_again.ogg
+ar,s_old_again,old,ابقي في الضوء يا ابنتي. ابقي في الضوء.,assets/voices/ar/s_old_again.ogg
+en,s_rev_1,shop,Please... don't be angry.,assets/voices/en/s_rev_1.ogg
+fr,s_rev_1,shop,S'il vous plaît... ne vous fâchez pas.,assets/voices/fr/s_rev_1.ogg
+ar,s_rev_1,shop,أرجوكِ... لا تغضبي.,assets/voices/ar/s_rev_1.ogg
+en,s_rev_2,shop,The mist comes every autumn and changes people into what you saw. Those guests were my neighbours.,assets/voices/en/s_rev_2.ogg
+fr,s_rev_2,shop,La brume vient chaque automne et transforme les gens en ce que vous avez vu. Ces clients étaient mes voisins.,assets/voices/fr/s_rev_2.ogg
+ar,s_rev_2,shop,الضباب يأتي كل خريف ويحوّل الناس إلى ما رأيتِه. أولئك النزلاء كانوا جيراني.,assets/voices/ar/s_rev_2.ogg
+en,s_rev_3,shop,"A child's singing keeps it back. I thought if I kept your boy, the town would be safe. I was a coward.",assets/voices/en/s_rev_3.ogg
+fr,s_rev_3,shop,"Le chant d'un enfant la repousse. J'ai cru qu'en gardant votre garçon, la ville serait sauve. J'étais un lâche.",assets/voices/fr/s_rev_3.ogg
+ar,s_rev_3,shop,غناء الطفل يبعده. ظننت أنني إن احتفظت بابنك ستنجو البلدة. كنت جبانًا.,assets/voices/ar/s_rev_3.ogg
+en,s_rev_4,mother,Show us the way out.,assets/voices/en/s_rev_4.ogg
+fr,s_rev_4,mother,Montrez-nous la sortie.,assets/voices/fr/s_rev_4.ogg
+ar,s_rev_4,mother,دلّنا على طريق الخروج.,assets/voices/ar/s_rev_4.ogg
+en,s_rev_5,shop,"Start the generator, in the corner. The floodlights will hold them. Then run to your car and drive east. Do not stop.",assets/voices/en/s_rev_5.ogg
+fr,s_rev_5,shop,"Démarrez le générateur, dans le coin. Les projecteurs les retiendront. Ensuite courez à votre voiture et roulez vers l'est. Ne vous arrêtez pas.",assets/voices/fr/s_rev_5.ogg
+ar,s_rev_5,shop,شغّلي المولّد في الزاوية. الأضواء الكاشفة ستوقفهم. ثم اركضي إلى سيارتك وسيري شرقًا. لا تتوقفي.,assets/voices/ar/s_rev_5.ogg
+en,s_room_1,mother,At least the room is lovely. I'll rest for a little while. Just a little while.,assets/voices/en/s_room_1.ogg
+fr,s_room_1,mother,Au moins la chambre est jolie. Je vais me reposer un peu. Juste un peu.,assets/voices/fr/s_room_1.ogg
+ar,s_room_1,mother,على الأقل الغرفة جميلة. سأرتاح قليلًا. قليلًا فقط.,assets/voices/ar/s_room_1.ogg
+en,s_room_2,mother,Let me turn off the light.,assets/voices/en/s_room_2.ogg
+fr,s_room_2,mother,Éteignons la lumière.,assets/voices/fr/s_room_2.ogg
+ar,s_room_2,mother,سأطفئ الضوء.,assets/voices/ar/s_room_2.ogg
+en,s_school_1,mother,His classroom. His drawings are still on the wall.,assets/voices/en/s_school_1.ogg
+fr,s_school_1,mother,Sa classe. Ses dessins sont encore accrochés au mur.,assets/voices/fr/s_school_1.ogg
+ar,s_school_1,mother,صفه. ما زالت رسوماته معلقة على الجدار.,assets/voices/ar/s_school_1.ogg
+en,s_school_2,mother,A man with a lantern... and a house full of windows. Who is the man who sells tiny things?,assets/voices/en/s_school_2.ogg
+fr,s_school_2,mother,Un homme avec une lanterne... et une maison pleine de fenêtres. Qui est le monsieur qui vend des petites choses ?,assets/voices/fr/s_school_2.ogg
+ar,s_school_2,mother,رجل يحمل فانوسًا... وبيت مليء بالنوافذ. من هو الرجل الذي يبيع الأشياء الصغيرة؟,assets/voices/ar/s_school_2.ogg
+en,s_shop_1,shop,"Welcome... welcome, madam. Can I help you?",assets/voices/en/s_shop_1.ogg
+fr,s_shop_1,shop,"Bienvenue... bienvenue, madame. Puis-je vous aider ?",assets/voices/fr/s_shop_1.ogg
+ar,s_shop_1,shop,أهلًا... أهلًا يا سيدتي. هل أستطيع مساعدتك؟,assets/voices/ar/s_shop_1.ogg
+en,s_shop_2,mother,"If you have heard of a little boy who went missing, please tell me. He is six years old.",assets/voices/en/s_shop_2.ogg
+fr,s_shop_2,mother,"Si vous avez entendu parler d'un petit garçon disparu, dites-le-moi. Il a six ans.",assets/voices/fr/s_shop_2.ogg
+ar,s_shop_2,mother,إن سمعتَ عن طفل صغير ضاع، أخبرني من فضلك. عمره ست سنوات.,assets/voices/ar/s_shop_2.ogg
+en,s_shop_3,shop,N-no! No... I have heard nothing. Nothing at all.,assets/voices/en/s_shop_3.ogg
+fr,s_shop_3,shop,N-non ! Non... Je n'ai rien entendu. Rien du tout.,assets/voices/fr/s_shop_3.ogg
+ar,s_shop_3,shop,لا! لا... لم أسمع شيئًا. لا شيء إطلاقًا.,assets/voices/ar/s_shop_3.ogg
+en,s_shop_4,shop,"But... come. Stay at our hotel, if you like. When we find the child, we will tell you.",assets/voices/en/s_shop_4.ogg
+fr,s_shop_4,shop,"Mais... venez. Restez dans notre hôtel, si vous voulez. Quand nous retrouverons l'enfant, nous vous préviendrons.",assets/voices/fr/s_shop_4.ogg
+ar,s_shop_4,shop,لكن... تعالي. ابقي في فندقنا إن أردتِ. وعندما نجد الطفل سنخبرك.,assets/voices/ar/s_shop_4.ogg
+en,s_shop_5,mother,This feels wrong. He is far too nervous. But I have nowhere else to look.,assets/voices/en/s_shop_5.ogg
+fr,s_shop_5,mother,Quelque chose cloche. Il est bien trop nerveux. Mais je n'ai nulle part ailleurs où chercher.,assets/voices/fr/s_shop_5.ogg
+ar,s_shop_5,mother,الأمر غريب. إنه متوتر أكثر من اللازم. لكن لا مكان آخر أبحث فيه.,assets/voices/ar/s_shop_5.ogg
+en,s_shop_6,mother,...Yes. All right.,assets/voices/en/s_shop_6.ogg
+fr,s_shop_6,mother,...Oui. D'accord.,assets/voices/fr/s_shop_6.ogg
+ar,s_shop_6,mother,...نعم. حسنًا.,assets/voices/ar/s_shop_6.ogg
+en,s_shop_7,shop,"Good. Good. Leave your car in front of the hotel, we will watch it. Follow me.",assets/voices/en/s_shop_7.ogg
+fr,s_shop_7,shop,"Bien. Bien. Laissez votre voiture devant l'hôtel, nous la surveillerons. Suivez-moi.",assets/voices/fr/s_shop_7.ogg
+ar,s_shop_7,shop,جيد. جيد. اتركي سيارتك أمام الفندق وسنراقبها. اتبعيني.,assets/voices/ar/s_shop_7.ogg
+en,s_shop_8,shop,"This is your key. Room seven, on the right. Rest. Tomorrow we search again.",assets/voices/en/s_shop_8.ogg
+fr,s_shop_8,shop,"Voici votre clé. Chambre sept, à droite. Reposez-vous. Demain, nous chercherons encore.",assets/voices/fr/s_shop_8.ogg
+ar,s_shop_8,shop,هذا مفتاحك. الغرفة سبعة على اليمين. استريحي. غدًا نبحث من جديد.,assets/voices/ar/s_shop_8.ogg
+en,s_shop_see,mother,A tiny shop at the end of the lane. The lights are on... Someone is inside.,assets/voices/en/s_shop_see.ogg
+fr,s_shop_see,mother,Une minuscule boutique au bout du chemin. La lumière est allumée... Quelqu'un est à l'intérieur.,assets/voices/fr/s_shop_see.ogg
+ar,s_shop_see,mother,متجر صغير في آخر الممر. الأضواء مضاءة... شخص ما بالداخل.,assets/voices/ar/s_shop_see.ogg
+en,s_sign_1,mother,'Do not approach'... Why would anyone put a sign like that on a quiet lane?,assets/voices/en/s_sign_1.ogg
+fr,s_sign_1,mother,« Ne pas approcher »... Pourquoi mettre un tel panneau sur un chemin tranquille ?,assets/voices/fr/s_sign_1.ogg
+ar,s_sign_1,mother,«لا تقترب»... لماذا يضع أحدهم لافتة كهذه في ممر هادئ؟,assets/voices/ar/s_sign_1.ogg
+en,s_sign_2,mother,But Adam came this way. I don't care what the sign says. I'm going in.,assets/voices/en/s_sign_2.ogg
+fr,s_sign_2,mother,Mais Adam est passé par ici. Je me moque de ce que dit le panneau. J'y vais.,assets/voices/fr/s_sign_2.ogg
+ar,s_sign_2,mother,لكن آدم مرّ من هنا. لا يهمني ما تقوله اللافتة. سأتقدم.,assets/voices/ar/s_sign_2.ogg
+en,s_sing_1,mother,Wait... someone is singing. That melody... it's Adam's lullaby!,assets/voices/en/s_sing_1.ogg
+fr,s_sing_1,mother,Attendez... quelqu'un chante. Cette mélodie... c'est la berceuse d'Adam !,assets/voices/fr/s_sing_1.ogg
+ar,s_sing_1,mother,انتظري... شخص ما يغني. هذه النغمة... إنها تهويدة آدم!,assets/voices/ar/s_sing_1.ogg
+en,s_toy,mother,"His little red car... He was here. Oh, Adam. Where did you go?",assets/voices/en/s_toy.ogg
+fr,s_toy,mother,"Sa petite voiture rouge... Il était ici. Oh, Adam. Où es-tu parti ?",assets/voices/fr/s_toy.ogg
+ar,s_toy,mother,سيارته الحمراء الصغيرة... كان هنا. آه يا آدم. إلى أين ذهبت؟,assets/voices/ar/s_toy.ogg
+en,s_wardrobe,mother,The sound comes from behind the wardrobe.,assets/voices/en/s_wardrobe.ogg
+fr,s_wardrobe,mother,Le son vient de derrière l'armoire.,assets/voices/fr/s_wardrobe.ogg
+ar,s_wardrobe,mother,الصوت يأتي من خلف الخزانة.,assets/voices/ar/s_wardrobe.ogg
+en,s_watch,mother,They only move when I look away. Don't turn around.,assets/voices/en/s_watch.ogg
+fr,s_watch,mother,Ils ne bougent que lorsque je détourne les yeux. Ne pas me retourner.,assets/voices/fr/s_watch.ogg
+ar,s_watch,mother,لا يتحركون إلا عندما أحوّل نظري. لا تلتفتي.,assets/voices/ar/s_watch.ogg
